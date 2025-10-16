@@ -1,0 +1,128 @@
+<html
+<head>
+    <meta charset="UTF-8">  
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>SeaToCity</title>
+</head>
+<body>
+    <header>
+        <img src="SeaToCity_logo_2021_Pink.png" alt="SeaToCity Logo" class="logo">
+        <nav>
+            <ul class="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="faq.html">FAQs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="wrapper">
+        <p>The Beginning of your Property Journey</p>
+        <h1>Frequently Asked Questions</h1>
+
+        <div class="faq">
+            <button class="accordion">
+                What is a Conveyancer?
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="panel">
+                <p>Conveyancing is the term for the legal and statutory processes required to effect the transfer of ownership of real estate from one person or entity to another. The preparation, execution, verification and lodgement of numerous legal documents are important elements of conveyancing.
+As your conveyancer we will explain clearly the meaning and importance of each document. We will use plain English, not complicated legal terms, to help you understand exactly what you are signing. Drawing upon your instructions, your conveyancer will also assist you to meet your legal obligations and protect your rights and interests. Investigating the title of the property is one of the most important elements of conveyancing.
+Whether buying or selling, you should be aware of anything affecting the property such as proposals by government departments, illegal buildings, or outstanding rates. We are able to conduct the appropriate searches and inquiries on your behalf.</p>
+            </div>
+    </div>
+        <div class="faq">
+            <button class="accordion">
+                <p>What is a Verification of Identity (VOI)</p>
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="panel">
+                <p>In April of 2014 the Land Titles Office introduced a new regulation that all Conveyancers, Banks and all lodging parties must be able to identify their clients.
+What does this mean to you?
+When meeting with Sea to City Conveyancing you will need to provide our office with:
+Drivers Licence and
+Passport or Birth Certificate
+Medicare Card
+If you do not have these documents available to you, please contact us to discuss this further with our office.
+If you are not able to get to our office to show us these documents, we can organise someone to come to you in your home or your office, what ever suites you.</p>
+        </div>
+    </div>
+            <div class="faq">
+            <button class="accordion">
+                <p>Will I have to pay stamp duty?</p>
+            <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="panel">
+                <p>A conveyancer is a licensed professional who specializes in property law and handles the legal aspects of buying and selling real estate. They ensure that the transfer of property ownership is smooth and legally compliant.</p>
+        </div>
+    </div>
+        <div class="faq">
+            <button class="accordion">
+                What is a Conveyancer?
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="panel">
+                <p>A conveyancer is a licensed professional who specializes in property law and handles the legal aspects of buying and selling real estate. They ensure that the transfer of property ownership is smooth and legally compliant.</p>
+        </div>
+    </div>
+        <div class="faq">
+            <button class="accordion">
+                <p>Why do I need a building and pest Inspection?</p>
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="panel">
+                <p>In South Australia, it's advisable to conduct a building inspection before the cooling-off period ends to ensure the property is in good condition.</p>
+            </div>
+    </div>
+        <div class="faq">
+            <button class="accordion">
+                What is a Conveyancer?
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="panel">
+                <p>A conveyancer is a licensed professional who specializes in property law and handles the legal aspects of buying and selling real estate. They ensure that the transfer of property ownership is smooth and legally compliant.</p>
+        </div>
+    </div>
+    </div>
+        <footer>
+    <div class="footer-container">
+        <div class="footer-logo">
+            <img src="SeaToCity_logo_2021_Pink.png" alt="SeaToCity Logo">
+        </div>
+
+        <div class="footer-info">
+        <h1>1 Mary Street (Door 2), Normanville, SA, 5204  by appointment only</h1>
+        <h1>Po Box 2031, Normanville, SA, 5204</h1>
+        <h1>Office: (08) 8558 2160</h1>
+        <h1>Mobile: 0407 793 672</h1>
+        <h1>Email: amy@seatocity.com.au</h1>
+        <button class="facebook-btn">Facebook</button>
+        </div>
+    </div>
+</footer>
+    <script>
+        var acc = document.getElementsByClassName
+        ("accordion");
+        var i;
+
+        for(i = 0; i < acc.length ; i++){
+            acc[i].addEventListener("click", function
+            () {
+                this.classList.toggle("active");
+                this.parentElement.classList.toggle
+                ("active");
+
+                var panel = this.nextElementSibling;
+
+                if(panel.style.display === "block"){
+                    panel.style.display = "none";
+                } else {
+                    panel.style.display = "block";
+                }
+            });
+        }
+    </script>
+    </body>
+    </html>
